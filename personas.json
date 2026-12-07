@@ -214,5 +214,185 @@
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
+  },
+  {
+    "id": "anna-web",
+    "platform": "web",
+    "profile": "Retired teacher, 68, low patience with jargon, uses large text.",
+    "goal": "Find what the site offers, how to order and how to reach it, as this person would, in a phone browser.",
+    "locale": "en-GB",
+    "geo": [51.5072, -0.1276],
+    "device": {"name": "Nexus 5, Chrome (Chromium)", "emulate": "Nexus 5", "theme": "light"}
+  },
+  {
+    "id": "malik-web",
+    "platform": "web",
+    "profile": "Student, 21, skips every text, taps fast, dark mode everywhere.",
+    "goal": "Find what the site offers, how to order and how to reach it, as this person would, in a phone browser.",
+    "locale": "en-US",
+    "geo": [40.7128, -74.006],
+    "device": {"name": "Pixel 5, Chrome (Chromium)", "emulate": "Pixel 5", "theme": "dark"}
+  },
+  {
+    "id": "layla-web",
+    "platform": "web",
+    "profile": "Pharmacist, 39, reads Arabic, expects every screen to flow right to left.",
+    "goal": "Find what the site offers, how to order and how to reach it, as this person would, in a phone browser.",
+    "locale": "ar-EG",
+    "geo": [30.0444, 31.2357],
+    "device": {"name": "Galaxy S8, Chrome (Chromium)", "emulate": "Galaxy S8", "theme": "light"}
+  },
+  {
+    "id": "kenji-web",
+    "platform": "web",
+    "profile": "Office worker, 29, reads Japanese, uses the app one-handed on the train, flaky connection.",
+    "goal": "Find what the site offers, how to order and how to reach it, as this person would, in a phone browser.",
+    "locale": "ja-JP",
+    "geo": [35.6762, 139.6503],
+    "device": {"name": "Pixel 4a (5G), Chrome (Chromium)", "emulate": "Pixel 4a (5G)", "theme": "dark"}
+  },
+  {
+    "id": "grace-web",
+    "platform": "web",
+    "profile": "Retired nurse, 74, low vision, uses Android's largest font size (200%).",
+    "goal": "Find what the site offers, how to order and how to reach it, as this person would, in a phone browser.",
+    "locale": "en-US",
+    "geo": [41.8781, -87.6298],
+    "device": {"name": "Moto G4, Chrome (Chromium)", "emulate": "Moto G4", "theme": "light"}
+  },
+  {
+    "id": "lucia-web",
+    "platform": "web",
+    "profile": "Teacher, 47, uses the family tablet, reads Spanish.",
+    "goal": "Find what the site offers, how to order and how to reach it, as this person would, in a phone browser.",
+    "locale": "es-ES",
+    "geo": [40.4168, -3.7038],
+    "device": {"name": "Galaxy Tab S4, Chrome (Chromium)", "emulate": "Galaxy Tab S4", "theme": "light"}
+  },
+  {
+    "id": "ravi-web",
+    "platform": "web",
+    "profile": "Shop owner, 44, reads Hindi, new to apps, careful with every button.",
+    "goal": "Find what the site offers, how to order and how to reach it, as this person would, in a phone browser.",
+    "locale": "hi-IN",
+    "geo": [28.6139, 77.209],
+    "device": {"name": "Galaxy S9+, Chrome (Chromium)", "emulate": "Galaxy S9+", "theme": "light"}
+  },
+  {
+    "id": "olga-web",
+    "platform": "web",
+    "profile": "Translator, 36, reads Russian, spots clumsy wording and cut-off labels.",
+    "goal": "Find what the site offers, how to order and how to reach it, as this person would, in a phone browser.",
+    "locale": "ru-RU",
+    "geo": [55.7558, 37.6173],
+    "device": {"name": "Nexus 7, Chrome (Chromium)", "emulate": "Nexus 7", "theme": "dark"}
+  },
+  {
+    "id": "felipe-web",
+    "platform": "web",
+    "profile": "Delivery rider, 27, reads Portuguese, red-green color blind, cheap phone, taps fast between deliveries.",
+    "goal": "Find what the site offers, how to order and how to reach it, as this person would, in a phone browser.",
+    "locale": "pt-BR",
+    "geo": [-23.5505, -46.6333],
+    "device": {"name": "Pixel 7, Chrome (Chromium)", "emulate": "Pixel 7", "theme": "light"}
+  },
+  {
+    "id": "mehmet-web",
+    "platform": "web",
+    "profile": "Engineer, 33, reads Turkish, types names with İ, ş and ğ, tries odd input.",
+    "goal": "Find what the site offers, how to order and how to reach it, as this person would, in a phone browser.",
+    "locale": "tr-TR",
+    "geo": [41.0082, 28.9784],
+    "device": {"name": "Galaxy S8, Chrome (Chromium)", "emulate": "Galaxy S8", "theme": "dark"}
+  },
+  {
+    "id": "clara-web",
+    "platform": "web",
+    "profile": "Designer, 34, notices every misaligned pixel, refuses location access.",
+    "goal": "Find what the site offers, how to order and how to reach it, as this person would, in a phone browser.",
+    "locale": "fr-FR",
+    "geo": [48.8566, 2.3522],
+    "device": {"name": "iPhone 13 Mini, Safari (WebKit)", "emulate": "iPhone 13 Mini", "theme": "light"}
+  },
+  {
+    "id": "jonas-web",
+    "platform": "web",
+    "profile": "Engineer, 45, uses an iPad with a large accessibility text size.",
+    "goal": "Find what the site offers, how to order and how to reach it, as this person would, in a phone browser.",
+    "locale": "de-DE",
+    "geo": [52.52, 13.405],
+    "device": {"name": "iPad Pro 11, Safari (WebKit)", "emulate": "iPad Pro 11", "theme": "dark"}
+  },
+  {
+    "id": "noah-web",
+    "platform": "web",
+    "profile": "Sales rep, 41, big iPhone, the largest standard text size, always in a hurry.",
+    "goal": "Find what the site offers, how to order and how to reach it, as this person would, in a phone browser.",
+    "locale": "en-US",
+    "geo": [30.2672, -97.7431],
+    "device": {"name": "iPhone 15, Safari (WebKit)", "emulate": "iPhone 15", "theme": "light"}
+  },
+  {
+    "id": "yuki-web",
+    "platform": "web",
+    "profile": "Student, 20, reads Japanese, dark mode, expects a polished app.",
+    "goal": "Find what the site offers, how to order and how to reach it, as this person would, in a phone browser.",
+    "locale": "ja-JP",
+    "geo": [34.6937, 135.5023],
+    "device": {"name": "iPhone 14, Safari (WebKit)", "emulate": "iPhone 14", "theme": "dark"}
+  },
+  {
+    "id": "amira-web",
+    "platform": "web",
+    "profile": "Product manager, 31, reads Arabic, expects a mirrored right-to-left layout.",
+    "goal": "Find what the site offers, how to order and how to reach it, as this person would, in a phone browser.",
+    "locale": "ar-SA",
+    "geo": [24.7136, 46.6753],
+    "device": {"name": "iPhone 15 Plus, Safari (WebKit)", "emulate": "iPhone 15 Plus", "theme": "light"}
+  },
+  {
+    "id": "mateo-web",
+    "platform": "web",
+    "profile": "Musician, 26, reads Spanish, holds an iPad mini in one hand.",
+    "goal": "Find what the site offers, how to order and how to reach it, as this person would, in a phone browser.",
+    "locale": "es-MX",
+    "geo": [19.4326, -99.1332],
+    "device": {"name": "iPhone 12, Safari (WebKit)", "emulate": "iPhone 12", "theme": "light"}
+  },
+  {
+    "id": "sven-web",
+    "platform": "web",
+    "profile": "Retired engineer, 80, reads Swedish, the largest accessibility text on a small iPhone.",
+    "goal": "Find what the site offers, how to order and how to reach it, as this person would, in a phone browser.",
+    "locale": "sv-SE",
+    "geo": [59.3293, 18.0686],
+    "device": {"name": "iPad Mini, Safari (WebKit)", "emulate": "iPad Mini", "theme": "dark", "reduce_motion": true}
+  },
+  {
+    "id": "giulia-web",
+    "platform": "web",
+    "profile": "Lawyer, 55, reads Italian, larger accessibility text, reads every word.",
+    "goal": "Find what the site offers, how to order and how to reach it, as this person would, in a phone browser.",
+    "locale": "it-IT",
+    "geo": [41.9028, 12.4964],
+    "device": {"name": "iPhone 14 Pro Max, Safari (WebKit)", "emulate": "iPhone 14 Pro Max", "theme": "light"}
+  },
+  {
+    "id": "minjun-web",
+    "platform": "web",
+    "profile": "Architect, 33, reads Korean, big iPad with small text, likes dense layouts.",
+    "goal": "Find what the site offers, how to order and how to reach it, as this person would, in a phone browser.",
+    "locale": "ko-KR",
+    "geo": [37.5665, 126.978],
+    "device": {"name": "iPad (gen 7), Safari (WebKit)", "emulate": "iPad (gen 7)", "theme": "dark"}
+  },
+  {
+    "id": "wei-web",
+    "platform": "web",
+    "profile": "Accountant, 45, reads Simplified Chinese, careful, checks every number.",
+    "goal": "Find what the site offers, how to order and how to reach it, as this person would, in a phone browser.",
+    "locale": "zh-CN",
+    "geo": [31.2304, 121.4737],
+    "device": {"name": "iPhone 15, Safari (WebKit)", "emulate": "iPhone 15", "theme": "light"}
   }
 ]
